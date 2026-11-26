@@ -1,6 +1,6 @@
 # How To Scrape Google Jobs
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-jobs/blob/main/24-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=how-to-scrape-google-jobs-github&transaction_id=102c8d36f7f0d0e5797b8f26152160)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-jobs/blob/main/24-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -669,5 +669,5 @@ if __name__ == "__main__":
 
 After the scraper finishes running, you’ll see all the CSV files saved in your local directory.
 
-Refer to this blog [blog post](https://oxylabs.io/blog/how-to-scrape-google-jobs) for a full guide featuring detailed insights and images.
+Refer to this blog [blog post](https://oxylabs.io/blog/how-to-scrape-google-jobs?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&groupid=877) for a full guide featuring detailed insights and images.
 
