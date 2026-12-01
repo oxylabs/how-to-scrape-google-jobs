@@ -19,7 +19,7 @@ In this two-part tutorial, we're going to show how to scrape Google Jobs data. F
     + [Notes](#notes)
   * [Scraping Google Jobs with Oxylabs API](#scraping-google-jobs-with-oxylabs-api)
   * [Google Jobs website overview](#google-jobs-website-overview)
-  * [1. Get a free trial and send a request](#1-get-a-free-trial-and-send-a-request)
+  * [1. Get API access and send a request](#1-get-api-access-and-send-a-request)
     + [Install Python](#install-python)
     + [Send a request for testing](#send-a-request-for-testing)
   * [2. Install and import libraries](#2-install-and-import-libraries)
@@ -109,8 +109,8 @@ In this guide, let’s scrape Google Jobs results asynchronously and extract the
 
 If you want to extract even more public data, such as job highlights, job description, and similar jobs, expand the code shown in this article to make additional API calls to the scraped job URLs.
 
-### 1. Get a free trial and send a request
-Visit the Oxylabs dashboard and create an account to claim your 1-week free trial for Google Jobs API, part of the Oxylabs Web Scraper API. It’s equipped with proxy servers, Custom Browser Instructions, Custom Parser, and other advanced features that’ll help you overcome blocks and fingerprinting. See this short guide that shows how to navigate the dashboard and get the free trial.
+### 1. Get API access and send a request
+Visit the Oxylabs dashboard and create an account to get access to Google Jobs API, part of the Oxylabs Web Scraper API. It’s equipped with proxy servers, Custom Browser Instructions, Custom Parser, and other advanced features that’ll help you overcome blocks and fingerprinting. See this short guide that shows how to navigate the dashboard. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 ### Install Python
 If you don’t have Python installed yet, you can download it from the official Python website. This tutorial is written with Python 3.12.0, so ensure that you have a compatible version.
