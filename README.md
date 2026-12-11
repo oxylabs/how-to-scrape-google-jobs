@@ -1,6 +1,6 @@
 # How To Scrape Google Jobs
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-jobs/blob/main/24-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-jobs/blob/main/24-Google-Scraper-API.png)](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -98,6 +98,8 @@ Here's an example of how the data can look like:
 In case the code doesn't work or your project is of bigger scale, please refer to the second part of the tutorial. There, we showcase how to scrape public data with Oxylabs API.
 
 ## Scraping Google Jobs with Oxylabs API
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-jobs&groupid=877) instead.
 
 ## Google Jobs website overview
 
